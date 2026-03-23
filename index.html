@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İyi Ki Doğdun Ceren! 🐰</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="loader" class="loader-wrapper">
+        <div class="bunny-loader">🐰</div>
+    </div>
+
+    <main id="main-content" class="hidden">
+        <section class="hero">
+            <div class="floating-bunnies" id="bunny-container"></div>
+            <div class="hero-content">
+                <img src="assets/hero_bunny.png" alt="Doğum Günü Tavşanı" class="hero-img">
+                <h1 class="title">İyi Ki Doğdun Cerencikkk!</h1>
+                <p class="subtitle">Uzun zaman sonra iyi ki tekrar görüşmüşüz. 💖</p>
+                <button id="celebrate-btn" class="btn">Kutlamayı Başlat!</button>
+            </div>
+        </section>
+
+        <section class="message-section">
+            <div class="glass-card">
+                <h2>Ceren'e Mesajım... ✨</h2>
+                <p>Bugün senin günün! Umarım yeni yaşın sana en mutlu, en neşeli anları getirir. Hayatının her anında
+                    güzellikler seninle olsun, iyi ki doğdun! Her şey dilediğince olsun! Her zaman gülmen dileğiyle! 💖
+                </p>
+            </div>
+        </section>
+
+        <section class="gift-section">
+            <div id="gift-container" class="gift-container">
+                <p class="click-hint" id="click-hint">Hediyeni Aç! 🎁</p>
+                <div class="css-gift-box" id="gift-box">
+                    <div class="box-lid">
+                        <div class="ribbon-bow"></div>
+                        <div class="ribbon-vertical"></div>
+                        <div class="ribbon-horizontal"></div>
+                    </div>
+                    <div class="box-body">
+                        <div class="ribbon-vertical"></div>
+                        <div class="ribbon-horizontal"></div>
+                    </div>
+                </div>
+                <div id="gift-message" class="gift-message hidden">
+                    <p>En büyük hediyen benim tabiki de 🐰✨</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
